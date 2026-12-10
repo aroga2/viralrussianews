@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-09T19:35:32.222570",
-    "collection_period": "2026-12-09",
+    "generated_at": "2026-12-10T21:33:49.542136",
+    "collection_period": "2026-12-10",
     "total_outlets": 6,
     "outlets": [
       {
@@ -33,8 +33,8 @@
   "stories": [
     {
       "rank": 1,
-      "title": "Герасимов доложил Путину о подготовке операции по освобождению города Запорожье13:42",
-      "title_ru": "Герасимов доложил Путину о подготовке операции по освобождению города Запорожье13:42",
+      "title": "Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00",
+      "title_ru": "Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00",
       "viral_score": 37,
       "outlets": [
         "RIA"
@@ -43,14 +43,14 @@
       "topic": "Politics",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'Герасимов доложил Путину о подготовке операции по освобождению города Запорожье13:42' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Герасимов доложил Путину о подготовке операции по освобождению города Запорожье13:42' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": [
         "politics",
         "trending",
@@ -59,34 +59,8 @@
     },
     {
       "rank": 2,
-      "title": "Рубио потребовал от Зеленского прекратить критику США и Трампа20:43",
-      "title_ru": "Рубио потребовал от Зеленского прекратить критику США и Трампа20:43",
-      "viral_score": 37,
-      "outlets": [
-        "RIA"
-      ],
-      "outlet_count": 1,
-      "topic": "Politics",
-      "vk_engagement": "LOW",
-      "prominence": "FEATURED",
-      "summary": "This story about 'Рубио потребовал от Зеленского прекратить критику США и Трампа20:43' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Рубио потребовал от Зеленского прекратить критику США и Трампа20:43' в тренде в 1 крупных российских новостных изданиях.",
-      "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
-      "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
-      "source_urls": [
-        "https://ria.ru/"
-      ],
-      "date": "2026-12-09",
-      "tags": [
-        "politics",
-        "trending",
-        "russia"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "СВР сообщила о приготовлении Европы к новому \"натиску на восток\"18:03",
-      "title_ru": "СВР сообщила о приготовлении Европы к новому \"натиску на восток\"18:03",
+      "title": "Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20",
+      "title_ru": "Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20",
       "viral_score": 37,
       "outlets": [
         "RIA"
@@ -95,14 +69,40 @@
       "topic": "Society",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'СВР сообщила о приготовлении Европы к новому \"натиску на восток\"18:03' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'СВР сообщила о приготовлении Европы к новому \"натиску на восток\"18:03' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "tags": [
+        "society",
+        "trending",
+        "russia"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53",
+      "title_ru": "Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53",
+      "viral_score": 37,
+      "outlets": [
+        "RIA"
+      ],
+      "outlet_count": 1,
+      "topic": "Society",
+      "vk_engagement": "LOW",
+      "prominence": "FEATURED",
+      "summary": "This story about 'Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53' в тренде в 1 крупных российских новостных изданиях.",
+      "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
+      "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
+      "source_urls": [
+        "https://ria.ru/"
+      ],
+      "date": "2026-12-10",
       "tags": [
         "society",
         "trending",
@@ -111,8 +111,8 @@
     },
     {
       "rank": 4,
-      "title": "Палата представителей одобрила проект о временном бюджете во избежание шатдауна21:55",
-      "title_ru": "Палата представителей одобрила проект о временном бюджете во избежание шатдауна21:55",
+      "title": "Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18",
+      "title_ru": "Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18",
       "viral_score": 37,
       "outlets": [
         "RIA"
@@ -121,14 +121,14 @@
       "topic": "Society",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'Палата представителей одобрила проект о временном бюджете во избежание шатдауна21:55' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Палата представителей одобрила проект о временном бюджете во избежание шатдауна21:55' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": [
         "society",
         "trending",
