@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T21:33:49.542136",
-    "collection_period": "2026-12-10",
+    "generated_at": "2026-12-11T22:36:04.373724",
+    "collection_period": "2026-12-11",
     "total_outlets": 6,
     "outlets": [
       {
@@ -33,34 +33,8 @@
   "stories": [
     {
       "rank": 1,
-      "title": "Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00",
-      "title_ru": "Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00",
-      "viral_score": 37,
-      "outlets": [
-        "RIA"
-      ],
-      "outlet_count": 1,
-      "topic": "Politics",
-      "vk_engagement": "LOW",
-      "prominence": "FEATURED",
-      "summary": "This story about 'Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Итоги года с Владимиром Путиным. Ключевые заявленияВчера, 11:00' в тренде в 1 крупных российских новостных изданиях.",
-      "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
-      "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
-      "source_urls": [
-        "https://ria.ru/"
-      ],
-      "date": "2026-12-10",
-      "tags": [
-        "politics",
-        "trending",
-        "russia"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20",
-      "title_ru": "Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20",
+      "title": "Президент рассказал об общих задачах прямой линии и Совета по правам человекаВчера, 18:47",
+      "title_ru": "Президент рассказал об общих задачах прямой линии и Совета по правам человекаВчера, 18:47",
       "viral_score": 37,
       "outlets": [
         "RIA"
@@ -69,14 +43,14 @@
       "topic": "Society",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Беспилотник врезался в многоэтажку в центре Брянска, есть пострадавшиеВчера, 23:20' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Президент рассказал об общих задачах прямой линии и Совета по правам человекаВчера, 18:47' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Президент рассказал об общих задачах прямой линии и Совета по правам человекаВчера, 18:47' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "tags": [
         "society",
         "trending",
@@ -84,9 +58,35 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "Жертвы взрыва в Киеве ехали на награждение к Зеленскому, сообщили силовикиВчера, 21:06",
+      "title_ru": "Жертвы взрыва в Киеве ехали на награждение к Зеленскому, сообщили силовикиВчера, 21:06",
+      "viral_score": 37,
+      "outlets": [
+        "RIA"
+      ],
+      "outlet_count": 1,
+      "topic": "Emergency",
+      "vk_engagement": "LOW",
+      "prominence": "FEATURED",
+      "summary": "This story about 'Жертвы взрыва в Киеве ехали на награждение к Зеленскому, сообщили силовикиВчера, 21:06' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Жертвы взрыва в Киеве ехали на награждение к Зеленскому, сообщили силовикиВчера, 21:06' в тренде в 1 крупных российских новостных изданиях.",
+      "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
+      "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
+      "source_urls": [
+        "https://ria.ru/"
+      ],
+      "date": "2026-12-11",
+      "tags": [
+        "emergency",
+        "trending",
+        "russia"
+      ]
+    },
+    {
       "rank": 3,
-      "title": "Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53",
-      "title_ru": "Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53",
+      "title": "Евродепутаты предложили создать рабочую группу по диалогу с РоссиейВчера, 16:43",
+      "title_ru": "Евродепутаты предложили создать рабочую группу по диалогу с РоссиейВчера, 16:43",
       "viral_score": 37,
       "outlets": [
         "RIA"
@@ -95,14 +95,14 @@
       "topic": "Society",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Мэр Киева сообщил о повреждении Южного моста через ДнепрВчера, 22:53' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Евродепутаты предложили создать рабочую группу по диалогу с РоссиейВчера, 16:43' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Евродепутаты предложили создать рабочую группу по диалогу с РоссиейВчера, 16:43' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "tags": [
         "society",
         "trending",
@@ -111,8 +111,8 @@
     },
     {
       "rank": 4,
-      "title": "Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18",
-      "title_ru": "Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18",
+      "title": "Лукашенко допустил возможность транзита украинского зерна через БелоруссиюВчера, 15:31",
+      "title_ru": "Лукашенко допустил возможность транзита украинского зерна через БелоруссиюВчера, 15:31",
       "viral_score": 37,
       "outlets": [
         "RIA"
@@ -121,14 +121,14 @@
       "topic": "Society",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Парламент Израиля утвердил новое правительство во главе с АйзенкотомВчера, 23:18' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Лукашенко допустил возможность транзита украинского зерна через БелоруссиюВчера, 15:31' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Лукашенко допустил возможность транзита украинского зерна через БелоруссиюВчера, 15:31' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "tags": [
         "society",
         "trending",
