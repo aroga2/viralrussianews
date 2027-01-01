@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T13:40:27.757722",
-    "collection_period": "2026-12-31",
+    "generated_at": "2027-01-01T14:06:18.666950",
+    "collection_period": "2027-01-01",
     "total_outlets": 6,
     "outlets": [
       {
@@ -33,34 +33,8 @@
   "stories": [
     {
       "rank": 1,
-      "title": "При ударе ВСУ по Льгову погибли 23 человека15:06",
-      "title_ru": "При ударе ВСУ по Льгову погибли 23 человека15:06",
-      "viral_score": 37,
-      "outlets": [
-        "RIA"
-      ],
-      "outlet_count": 1,
-      "topic": "Emergency",
-      "vk_engagement": "LOW",
-      "prominence": "FEATURED",
-      "summary": "This story about 'При ударе ВСУ по Льгову погибли 23 человека15:06' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'При ударе ВСУ по Льгову погибли 23 человека15:06' в тренде в 1 крупных российских новостных изданиях.",
-      "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
-      "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
-      "source_urls": [
-        "https://ria.ru/"
-      ],
-      "date": "2026-12-31",
-      "tags": [
-        "emergency",
-        "trending",
-        "russia"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "В Красноярском крае обвал заблокировал в пещере 11 туристов11:14",
-      "title_ru": "В Красноярском крае обвал заблокировал в пещере 11 туристов11:14",
+      "title": "Премьер Франции испугался итогов предстоящих выборов президента10:26",
+      "title_ru": "Премьер Франции испугался итогов предстоящих выборов президента10:26",
       "viral_score": 37,
       "outlets": [
         "RIA"
@@ -69,14 +43,40 @@
       "topic": "Society",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'В Красноярском крае обвал заблокировал в пещере 11 туристов11:14' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'В Красноярском крае обвал заблокировал в пещере 11 туристов11:14' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Премьер Франции испугался итогов предстоящих выборов президента10:26' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Премьер Франции испугался итогов предстоящих выборов президента10:26' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-31",
+      "date": "2027-01-01",
+      "tags": [
+        "society",
+        "trending",
+        "russia"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Украинские боевики 4007 раз нарушили режим прекращения огня12:21",
+      "title_ru": "Украинские боевики 4007 раз нарушили режим прекращения огня12:21",
+      "viral_score": 37,
+      "outlets": [
+        "RIA"
+      ],
+      "outlet_count": 1,
+      "topic": "Society",
+      "vk_engagement": "LOW",
+      "prominence": "FEATURED",
+      "summary": "This story about 'Украинские боевики 4007 раз нарушили режим прекращения огня12:21' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Украинские боевики 4007 раз нарушили режим прекращения огня12:21' в тренде в 1 крупных российских новостных изданиях.",
+      "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
+      "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
+      "source_urls": [
+        "https://ria.ru/"
+      ],
+      "date": "2027-01-01",
       "tags": [
         "society",
         "trending",
@@ -85,52 +85,52 @@
     },
     {
       "rank": 3,
-      "title": "Россия вернула 350 военнослужащих из украинского плена12:46",
-      "title_ru": "Россия вернула 350 военнослужащих из украинского плена12:46",
+      "title": "Трамп поручил применить антикоммунистический закон эпохи маккартизма11:30",
+      "title_ru": "Трамп поручил применить антикоммунистический закон эпохи маккартизма11:30",
       "viral_score": 37,
       "outlets": [
         "RIA"
       ],
       "outlet_count": 1,
-      "topic": "Military",
+      "topic": "Politics",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'Россия вернула 350 военнослужащих из украинского плена12:46' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'Россия вернула 350 военнослужащих из украинского плена12:46' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'Трамп поручил применить антикоммунистический закон эпохи маккартизма11:30' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'Трамп поручил применить антикоммунистический закон эпохи маккартизма11:30' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "tags": [
-        "military",
+        "politics",
         "trending",
         "russia"
       ]
     },
     {
       "rank": 4,
-      "title": "ВСУ 420 раз нарушили режим прекращения огня12:16",
-      "title_ru": "ВСУ 420 раз нарушили режим прекращения огня12:16",
+      "title": "В Джамму и Кашмире после схода лавин погибли более 50 человек16:17",
+      "title_ru": "В Джамму и Кашмире после схода лавин погибли более 50 человек16:17",
       "viral_score": 37,
       "outlets": [
         "RIA"
       ],
       "outlet_count": 1,
-      "topic": "Society",
+      "topic": "Emergency",
       "vk_engagement": "LOW",
       "prominence": "FEATURED",
-      "summary": "This story about 'ВСУ 420 раз нарушили режим прекращения огня12:16' is trending across 1 major Russian news outlets.",
-      "summary_ru": "Эта история о 'ВСУ 420 раз нарушили режим прекращения огня12:16' в тренде в 1 крупных российских новостных изданиях.",
+      "summary": "This story about 'В Джамму и Кашмире после схода лавин погибли более 50 человек16:17' is trending across 1 major Russian news outlets.",
+      "summary_ru": "Эта история о 'В Джамму и Кашмире после схода лавин погибли более 50 человек16:17' в тренде в 1 крупных российских новостных изданиях.",
       "why_trending": "This story is trending because it appears across 1 major outlets with a viral score of 37/100.",
       "why_trending_ru": "Эта история в тренде, потому что появляется в 1 крупных изданиях с вирусным рейтингом 37/100.",
       "source_urls": [
         "https://ria.ru/"
       ],
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "tags": [
-        "society",
+        "emergency",
         "trending",
         "russia"
       ]
